@@ -44,13 +44,17 @@ of them needs you, it lets you know. Claude Code stays exactly the same: CodeDoc
 | System | File |
 | --- | --- |
 | Windows 10 or 11, 64-bit | `.exe` installer, for just you (no admin rights) or for all users |
-| Ubuntu 24.04 and derivatives, 64-bit | `.deb` package (still in testing) |
+| Ubuntu 24.04 or newer and derivatives (Zorin OS 18, Linux Mint 22), 64-bit | `.deb` package (still in testing) |
+| macOS | Coming soon |
 
 Installers are published on the [Releases](https://github.com/ninjacoffee91/codedock/releases) page and on the
-[website](https://ninjacoffee91.github.io/codedock/en/#download). The first public release is coming soon.
+[website](https://ninjacoffee91.github.io/codedock/en/#download). The first public release is
+**[2.0.1-rc3](https://github.com/ninjacoffee91/codedock/releases/tag/v2.0.1-rc3)**; see what changed in the
+[changelog](CHANGELOG.md).
 
 - You need [Claude Code](https://github.com/anthropics/claude-code) installed and working. Antigravity is optional.
-- The app is in Portuguese for now; English is on the way.
+- The app speaks English and Portuguese. It follows your system language; to choose, use Preferences > General >
+  Language.
 - The Windows installer is not digitally signed yet, so Windows may show "Windows protected your PC". Click
   "More info" and then "Run anyway".
 
