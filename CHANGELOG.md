@@ -23,8 +23,8 @@ tested on Windows and on Ubuntu, with the known issues listed at the end.
 - Requests from the window now go through a small server written in Rust inside the app, in front of the existing
   one. Nothing changes on screen; it is the second step of moving CodeDock to Rust.
 - From 2.0.0: the window is drawn by the system's own engine (Microsoft Edge WebView2 on Windows, WebKitGTK on Linux)
-  instead of a bundled Chromium (Electron). The Windows installer went from about 114 MB to about 30 MB, and the app
-  uses less memory. Screens, tabs, chats, accounts, sync and preferences stay the same.
+  instead of a bundled Chromium (Electron). The Windows installer went from about 119 MB to about 30 MB.
+  Screens, tabs, chats, accounts, sync and preferences stay the same.
 - From 2.0.0: new icon, a quay with two containers and a chat bubble.
 
 ### Security
