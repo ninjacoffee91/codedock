@@ -48,8 +48,8 @@ delas precisa de você, ele avisa. O Claude Code continua o mesmo: o CodeDock or
 | macOS | Em breve |
 
 Os instaladores ficam na página de [Releases](https://github.com/ninjacoffee91/codedock/releases) e no
-[site](https://ninjacoffee91.github.io/codedock/#download). A primeira versão pública é a
-**[2.0.1-rc3](https://github.com/ninjacoffee91/codedock/releases/tag/v2.0.1-rc3)**; o que mudou está no
+[site](https://ninjacoffee91.github.io/codedock/#download). A versão mais recente é a
+**[2.1.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.1.0)**; o que mudou está no
 [changelog](CHANGELOG.md) (em inglês).
 
 - Você precisa do [Claude Code](https://github.com/anthropics/claude-code) instalado e funcionando. O

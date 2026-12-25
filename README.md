@@ -48,8 +48,8 @@ of them needs you, it lets you know. Claude Code stays exactly the same: CodeDoc
 | macOS | Coming soon |
 
 Installers are published on the [Releases](https://github.com/ninjacoffee91/codedock/releases) page and on the
-[website](https://ninjacoffee91.github.io/codedock/en/#download). The first public release is
-**[2.0.1-rc3](https://github.com/ninjacoffee91/codedock/releases/tag/v2.0.1-rc3)**; see what changed in the
+[website](https://ninjacoffee91.github.io/codedock/en/#download). The latest release is
+**[2.1.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.1.0)**; see what changed in the
 [changelog](CHANGELOG.md).
 
 - You need [Claude Code](https://github.com/anthropics/claude-code) installed and working. Antigravity is optional.

@@ -3,6 +3,53 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [2.1.0] - 2026-12-25
+
+First stable release. It includes everything in 2.0.1-rc3, the fixes of the final 2.0.1 (never published on its own)
+and the third step of moving CodeDock to Rust.
+
+### Added
+
+- "Claude Code and accounts": each account's card shows, below the limit line, the tabs stopped at that account's
+  usage limit, with the "Continue with Antigravity…" (or "with Claude") button. It never switches accounts.
+- Files with many lines open read-only, so the window does not freeze, with an **Edit anyway** button: always above
+  10,000 lines and, below that, when the window's engine is slow to make the file editable (CodeDock measures it).
+
+### Changed
+
+- The folder picker of "New project", the project's file tree, file search, opening and saving files in the editor
+  and "Agent instructions" (CLAUDE.md and AGENTS.md) are now handled by the app itself, in Rust. Nothing changes on
+  screen. Saving still checks whether the file changed outside CodeDock and keeps the BOM and Windows line breaks.
+- The editor saves files up to 2 MB, the same limit as opening (before, only up to about 60 KB). Above that it shows a
+  clear error instead of "The CodeDock service did not respond".
+- The message about a busy port is clearer.
+
+### Fixed
+
+- Windows: under a very heavy burst of requests, the internal server no longer runs out of network connections
+  (known issue of 2.0.1-rc3).
+- After CodeDock restarts, a window still showing the old page gets the "reload" notice again instead of a network
+  error (known issue of 2.0.1-rc3).
+- If the internal service stops, the window gets an error right away instead of waiting.
+- Clicking Save twice in a row no longer fails: one save waits for the other. Temporary files left by a crash in the
+  middle of a save are cleaned up by the next save in that folder.
+- In the Terminal, the last line is no longer cut off at the bottom of the window.
+- Startup error details follow the app's language.
+
+### Security
+
+- Saving never writes outside the project folder, not even when another program swaps a folder in the path for a
+  link in the middle of the save.
+
+### Known issues
+
+- The Windows installer is not digitally signed yet, so Windows may show "Windows protected your PC". Click
+  "More info" and then "Run anyway".
+- The Linux package was tested on Ubuntu running under WSL, not yet on a regular Linux desktop.
+- On some window engines, after "Edit anyway" on a huge file, opening another file may take a few seconds. Close the
+  big tab.
+- Typing in the very first instant after a file opens may be lost.
+
 ## [2.0.1-rc3] - 2026-12-24
 
 **First public release of CodeDock.** Earlier versions (1.x and 2.0.0) were only used privately; the highlights of
@@ -42,4 +89,5 @@ tested on Windows and on Ubuntu, with the known issues listed at the end.
 - After CodeDock restarts, a window still showing the old page may get a network error instead of the "reload"
   notice. Press F5.
 
+[2.1.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.1.0
 [2.0.1-rc3]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.0.1-rc3
