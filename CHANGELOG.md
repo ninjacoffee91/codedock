@@ -3,6 +3,19 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [2.2.2] - 2026-12-26
+
+Windows only for now.
+
+### Fixed
+
+- In a chat on another computer that had gone offline, a message disappeared from the box without being sent. The text and the
+  attachments now stay, with a notice.
+- A message that is not confirmed within 8 seconds returns to the box. After reconnecting, it is removed if it had arrived.
+  Nothing is sent again on its own.
+- Without a connection, permission answers and mode or model changes looked done when they were not.
+- The text in the box is recovered after CodeDock restarts, when the chat is reopened in the same window.
+
 ## [2.2.1] - 2026-12-26
 
 Windows only for now.
@@ -134,6 +147,7 @@ tested on Windows and on Ubuntu, with the known issues listed at the end.
 - After CodeDock restarts, a window still showing the old page may get a network error instead of the "reload"
   notice. Press F5.
 
+[2.2.2]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.2
 [2.2.1]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.1
 [2.2.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.0
 [2.1.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.1.0
