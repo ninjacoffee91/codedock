@@ -3,6 +3,17 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [2.2.1] - 2026-12-26
+
+Windows only for now.
+
+### Fixed
+
+- With a paired computer turned off, the project list stayed empty for about 20 seconds at startup. It no longer waits for
+  other computers, and shows "Reading the projects…" while it loads.
+- Clicking a chat several times in a row could open it in more than one tab.
+- A late reply could bring back a tab that had already been closed.
+
 ## [2.2.0] - 2026-12-26
 
 Windows only for now. **If you sync with Google Drive, you need this version:** the Google credential built into earlier
@@ -33,7 +44,6 @@ versions was replaced on December 26, 2026, and the old one was deleted. Your co
 
 - Linux: there is no 2.2.0 package yet. With the 2.1.0 package, Google Drive sync should stop working until a new package is
   out. Everything else keeps working.
-- Sync after the credential change was tested with a simulated Google service.
 - The Windows installer is not digitally signed yet.
 - In a very narrow tab with a state badge and two accounts, the account name may shrink to one letter.
 - The two editor issues listed in 2.1.0 remain.
@@ -124,6 +134,7 @@ tested on Windows and on Ubuntu, with the known issues listed at the end.
 - After CodeDock restarts, a window still showing the old page may get a network error instead of the "reload"
   notice. Press F5.
 
+[2.2.1]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.1
 [2.2.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.0
 [2.1.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.1.0
 [2.0.1-rc3]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.0.1-rc3

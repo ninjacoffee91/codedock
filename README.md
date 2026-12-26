@@ -49,7 +49,7 @@ of them needs you, it lets you know. Claude Code stays exactly the same: CodeDoc
 
 Installers are published on the [Releases](https://github.com/ninjacoffee91/codedock/releases) page and on the
 [website](https://ninjacoffee91.github.io/codedock/en/#download). The latest release is
-**[2.2.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.0)**, for Windows; see what changed in the
+**[2.2.1](https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.1)**, for Windows; see what changed in the
 [changelog](CHANGELOG.md). Linux is still on
 [2.1.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.1.0), where Google Drive sync should not work
 until a new package is out.

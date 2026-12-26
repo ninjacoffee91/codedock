@@ -49,7 +49,7 @@ delas precisa de você, ele avisa. O Claude Code continua o mesmo: o CodeDock or
 
 Os instaladores ficam na página de [Releases](https://github.com/ninjacoffee91/codedock/releases) e no
 [site](https://ninjacoffee91.github.io/codedock/#download). A versão mais recente é a
-**[2.2.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.0)**, para Windows; o que mudou está no
+**[2.2.1](https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.1)**, para Windows; o que mudou está no
 [changelog](CHANGELOG.md) (em inglês). O Linux continua na
 [2.1.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.1.0), em que a sincronização pelo Google Drive
 não deve funcionar até sair um pacote novo.
