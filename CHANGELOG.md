@@ -3,6 +3,41 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [2.2.0] - 2026-12-26
+
+Windows only for now. **If you sync with Google Drive, you need this version:** the Google credential built into earlier
+versions was replaced on December 26, 2026, and the old one was deleted. Your connection, files and chats are kept.
+
+### Added
+
+- "Chats": the project name is now a list, to switch projects without going back to "Projects". It shows every project that
+  is not hidden, with your categories and a ★ on favorites. Open tabs do not change.
+
+### Changed
+
+- The built-in Google credential is new. If you entered your own credential, nothing changes.
+- Tabs have two lines, at the same height as before: the chat title on top; the project, the account (with more than one)
+  and the state below. The strip on the left is the project's color.
+- Permissive mode shows on the tab as a red open padlock, which does not disappear when the tab gets narrow.
+- In the chat list, the title takes the whole line. In the Compact list each chat now takes two tight lines.
+
+### Fixed
+
+- After `/rename`, the tab kept the old title.
+- With CodeDock in English, "continues", "agent", "from <computer>" and the titles of the sign-in, install and update tabs
+  showed in Portuguese.
+- When Google refuses the credential, CodeDock now says what to do, instead of repeating Google's technical message.
+  Automatic sync also reports it; before, it failed silently.
+
+### Known issues
+
+- Linux: there is no 2.2.0 package yet. With the 2.1.0 package, Google Drive sync should stop working until a new package is
+  out. Everything else keeps working.
+- Sync after the credential change was tested with a simulated Google service.
+- The Windows installer is not digitally signed yet.
+- In a very narrow tab with a state badge and two accounts, the account name may shrink to one letter.
+- The two editor issues listed in 2.1.0 remain.
+
 ## [2.1.0] - 2026-12-25
 
 First stable release. It includes everything in 2.0.1-rc3, the fixes of the final 2.0.1 (never published on its own)
@@ -89,5 +124,6 @@ tested on Windows and on Ubuntu, with the known issues listed at the end.
 - After CodeDock restarts, a window still showing the old page may get a network error instead of the "reload"
   notice. Press F5.
 
+[2.2.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.0
 [2.1.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.1.0
 [2.0.1-rc3]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.0.1-rc3
