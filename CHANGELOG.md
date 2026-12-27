@@ -3,6 +3,36 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [2.2.3] - 2026-12-27
+
+Windows and Linux.
+
+### Added
+
+- Log in to Claude and Antigravity accounts without a terminal tab.
+- Preference: Enter sends or adds a line. Ctrl+Enter always sends.
+
+### Changed
+
+- The send button is an icon; in a narrow chat, the other buttons too.
+- Choosing a chat always shows the end of it.
+
+### Security
+
+- Paired devices can no longer read or write files that usually hold secrets through the file window.
+
+### Fixed
+
+- A removed device could block its own new pairing for a few minutes.
+- A lost message could disappear when another window had sent the same sentence.
+- Closing a tab could, rarely, end an unrelated program whose process number had been reused (Windows).
+- A terminal tab closed right after opening could leave the program running.
+- Large border on the "permissive" badge.
+
+### Known issues
+
+- Linux: tested on a test install of Ubuntu 26.04; Google Drive sync on Linux has not been tested with the real Google service.
+
 ## [2.2.2] - 2026-12-26
 
 Windows only for now.
@@ -147,6 +177,7 @@ tested on Windows and on Ubuntu, with the known issues listed at the end.
 - After CodeDock restarts, a window still showing the old page may get a network error instead of the "reload"
   notice. Press F5.
 
+[2.2.3]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.3
 [2.2.2]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.2
 [2.2.1]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.1
 [2.2.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.0
