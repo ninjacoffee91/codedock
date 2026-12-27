@@ -3,6 +3,32 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [2.3.0] - 2026-12-27
+
+Windows and Linux.
+
+### Added
+
+- Paths mentioned in a chat become links: open, show in folder, copy or run, always showing the real path.
+- Running a program asks first; for shortcuts, it shows the target and the arguments.
+- Option to allow paired devices to sign in to the accounts, off by default.
+
+### Security
+
+- More files that usually hold secrets are refused to paired devices in the file window.
+
+### Fixed
+
+- Folder names reserved by Windows are refused, with the reason.
+- "Resume the last chat" could fail to open the tab.
+- Send button cut off in a very narrow chat.
+- On exit, programs opened by the chats are ended too.
+- Folders with `%` in the name could open the wrong one in VS Code and in the external PowerShell window.
+
+### Known issues
+
+- Linux: this version's package has not been installed on a Linux desktop yet; Google Drive sync on Linux has not been tested with the real Google service.
+
 ## [Android 0.1.3] - 2026-12-27
 
 First public preview of the Android app, a remote control for CodeDock 2.2.2 or newer on your computer.
