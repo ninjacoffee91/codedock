@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>All your Claude Code projects in one window.</strong><br>
-  For Windows and Linux. Free.
+  For Windows and Linux, with an Android preview. Free.
 </p>
 
 <p align="center">
@@ -45,6 +45,7 @@ of them needs you, it lets you know. Claude Code stays exactly the same: CodeDoc
 | --- | --- |
 | Windows 10 or 11, 64-bit | `.exe` installer, for just you (no admin rights) or for all users |
 | Ubuntu 24.04 or newer and derivatives (Zorin OS 18, Linux Mint 22), 64-bit | `.deb` package (still in testing) |
+| Android 8.0 or newer, 64-bit ARM (public preview) | [`.apk`, version 0.1.3](https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.1.3), a remote control for a computer with CodeDock 2.2.2 or newer |
 | macOS | Coming soon |
 
 Installers are published on the [Releases](https://github.com/ninjacoffee91/codedock/releases) page and on the

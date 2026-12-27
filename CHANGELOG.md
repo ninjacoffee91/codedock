@@ -3,6 +3,20 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [Android 0.1.3] - 2026-12-27
+
+First public preview of the Android app, a remote control for CodeDock 2.2.2 or newer on your computer.
+
+### Added
+
+- Projects and chats of the paired computer, new chats, permission requests, attachments and photos.
+- Open a new project and switch a project's Claude account, confirmed with fingerprint or screen lock.
+
+### Known issues
+
+- No terminal, no file download and no notifications while the app is closed.
+- Tested on one phone and on an Android 16 emulator; Android 8 to 15 not tested.
+
 ## [2.2.3] - 2026-12-27
 
 Windows and Linux.
