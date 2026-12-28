@@ -3,6 +3,18 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [2.3.1] - 2026-12-27
+
+Windows and Linux.
+
+### Fixed
+
+- A chat from another account lost its name when it went from Chat mode to the Terminal. The copy now shows the original chat's name.
+
+### Known issues
+
+- Linux: this version's package has not been installed on a Linux desktop yet; Google Drive sync on Linux has not been tested with the real Google service.
+
 ## [2.3.0] - 2026-12-27
 
 Windows and Linux.
