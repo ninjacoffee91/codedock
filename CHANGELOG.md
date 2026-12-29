@@ -3,6 +3,25 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [Android 0.2.0] - 2026-12-29
+
+Public preview of the Android app, for CodeDock 2.3.0 or newer on your computer.
+
+### Added
+
+- Terminal, with a bar for Esc, Tab, Ctrl, arrows and Paste.
+- Sign in to Claude and Antigravity accounts, when allowed on the computer.
+- Paths in a chat become links; running a file asks for confirmation and fingerprint or screen lock.
+
+### Changed
+
+- Reconnecting downloads only the terminal on screen.
+
+### Known issues
+
+- No copying from the terminal, no file download and no notifications while the app is closed.
+- Tested on one phone and on an Android 16 emulator; Android 8 to 15 not tested.
+
 ## [2.4.0] - 2026-12-29
 
 Windows and Linux.
