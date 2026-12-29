@@ -3,6 +3,24 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [2.4.0] - 2026-12-29
+
+Windows and Linux.
+
+### Changed
+
+- CodeDock is now a single program, written in Rust: Node.js is no longer in the package. The Windows installer went from 30.6 MB to 4.1 MB, and the Linux package from 57.0 MB to 5.7 MB. Features, files, accounts and paired devices stay the same.
+- A copy of the preferences is kept before the first change (`settings.antes-da-2.4.0.json`). To go back, install 2.3.1 over it.
+
+### Fixed
+
+- A file that is not in UTF-8 lost its accented characters when saved in CodeDock. It now opens as read-only, with the reason.
+
+### Known issues
+
+- The Android preview (0.1.3) has not been confirmed with this version yet.
+- Linux: this version's package has not been installed on a Linux desktop yet; Google Drive sync on Linux has not been tested with the real Google service.
+
 ## [2.3.1] - 2026-12-27
 
 Windows and Linux.

@@ -50,7 +50,7 @@ of them needs you, it lets you know. Claude Code stays exactly the same: CodeDoc
 
 Installers are published on the [Releases](https://github.com/ninjacoffee91/codedock/releases) page and on the
 [website](https://ninjacoffee91.github.io/codedock/en/#download). The latest release is
-**[2.3.1](https://github.com/ninjacoffee91/codedock/releases/tag/v2.3.1)**, for Windows and Linux; see what changed in the
+**[2.4.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.4.0)**, for Windows and Linux; see what changed in the
 [changelog](CHANGELOG.md).
 
 - You need [Claude Code](https://github.com/anthropics/claude-code) installed and working. Antigravity is optional.
