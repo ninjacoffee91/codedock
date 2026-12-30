@@ -50,7 +50,7 @@ delas precisa de você, ele avisa. O Claude Code continua o mesmo: o CodeDock or
 
 Os instaladores ficam na página de [Releases](https://github.com/ninjacoffee91/codedock/releases) e no
 [site](https://ninjacoffee91.github.io/codedock/#download). A versão mais recente é a
-**[2.4.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.4.0)**, para Windows e Linux; o que mudou está no
+**[2.5.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.5.0)**, para Windows e Linux; o que mudou está no
 [changelog](CHANGELOG.md) (em inglês).
 
 - Você precisa do [Claude Code](https://github.com/anthropics/claude-code) instalado e funcionando. O

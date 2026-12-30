@@ -3,6 +3,21 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [2.5.0] - 2026-12-30
+
+Windows and Linux.
+
+### Added
+
+- Claude and Antigravity in the same chat: switch agents in the same tab, and the other one knows what has been said. "Split the agents" gives back the two chats.
+- Artifacts panel: files, deliverables, paths, links and code blocks from the chat, with filters and search.
+- A notice when Claude Code holds a message from another chat because only one of the two is in permissive mode.
+
+### Known issues
+
+- The Android preview (0.2.0) has not been confirmed with this version yet.
+- Linux: the automated tests did not run on Linux for this version, and its package has not been installed on a Linux desktop yet; Google Drive sync on Linux has not been tested with the real Google service.
+
 ## [Android 0.2.0] - 2026-12-29
 
 Public preview of the Android app, for CodeDock 2.3.0 or newer on your computer.
