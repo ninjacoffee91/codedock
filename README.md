@@ -45,12 +45,12 @@ of them needs you, it lets you know. Claude Code stays exactly the same: CodeDoc
 | --- | --- |
 | Windows 10 or 11, 64-bit | `.exe` installer, for just you (no admin rights) or for all users |
 | Ubuntu 24.04 or newer and derivatives (Zorin OS 18, Linux Mint 22), 64-bit | `.deb` package (still in testing) |
-| Android 8.0 or newer, 64-bit ARM (public preview) | [`.apk`, version 0.2.0](https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.2.0), a remote control for a computer with CodeDock 2.3.0 or newer |
+| Android 8.0 or newer, 64-bit ARM (public preview) | [`.apk`, version 0.3.0](https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.3.0), a remote control for a computer with CodeDock 2.3.0 or newer |
 | macOS | Coming soon |
 
 Installers are published on the [Releases](https://github.com/ninjacoffee91/codedock/releases) page and on the
 [website](https://ninjacoffee91.github.io/codedock/en/#download). The latest release is
-**[2.5.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.5.0)**, for Windows and Linux; see what changed in the
+**[2.6.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.6.0)**, for Windows and Linux; see what changed in the
 [changelog](CHANGELOG.md).
 
 - You need [Claude Code](https://github.com/anthropics/claude-code) installed and working. Antigravity is optional.

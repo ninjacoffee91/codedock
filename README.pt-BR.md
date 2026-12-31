@@ -45,12 +45,12 @@ delas precisa de você, ele avisa. O Claude Code continua o mesmo: o CodeDock or
 | --- | --- |
 | Windows 10 ou 11, 64 bits | Instalador `.exe`, só para você (sem administrador) ou para todos os usuários |
 | Ubuntu 24.04 ou mais novo e derivados (Zorin OS 18, Linux Mint 22), 64 bits | Pacote `.deb` (ainda em teste) |
-| Android 8.0 ou mais novo, ARM de 64 bits (prévia pública) | [`.apk`, versão 0.2.0](https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.2.0), um controle remoto para um computador com o CodeDock 2.3.0 ou mais novo |
+| Android 8.0 ou mais novo, ARM de 64 bits (prévia pública) | [`.apk`, versão 0.3.0](https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.3.0), um controle remoto para um computador com o CodeDock 2.3.0 ou mais novo |
 | macOS | Em breve |
 
 Os instaladores ficam na página de [Releases](https://github.com/ninjacoffee91/codedock/releases) e no
 [site](https://ninjacoffee91.github.io/codedock/#download). A versão mais recente é a
-**[2.5.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.5.0)**, para Windows e Linux; o que mudou está no
+**[2.6.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.6.0)**, para Windows e Linux; o que mudou está no
 [changelog](CHANGELOG.md) (em inglês).
 
 - Você precisa do [Claude Code](https://github.com/anthropics/claude-code) instalado e funcionando. O

@@ -3,6 +3,47 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [Android 0.3.0] - 2026-12-30
+
+Public preview of the Android app. Agent switching, held messages and stopped tabs need CodeDock 2.6.0 or newer on your computer.
+
+### Added
+
+- Switch between Claude and Antigravity in the same chat, from the agent icon in the message box.
+- Deliver and Discard for messages held by Claude Code (fingerprint or screen lock when the receiving chat is permissive).
+- Chats reopened stopped by CodeDock 2.6.0 show as stopped; Continue starts the agent.
+- Copy text from the terminal, in a sheet where long-press selection works.
+
+### Fixed
+
+- "Connected again" no longer covers another notice.
+- The Run button in path confirmations only activates after scrolling long arguments to the end.
+
+## [2.6.0] - 2026-12-30
+
+### Added
+
+- Icon-based message box (one line at rest, full width when typing) with attach, mode, agent, model and Enter icons.
+- Deliver and Discard controls for messages held by Claude Code (locally and from paired devices).
+- Reopen previously open tabs on startup (stopped by default; optional auto-start preference, off by default).
+- Warning when turning on permissive mode while chats are open.
+- Double-clicking a project opens its Chats tab.
+
+### Changed
+
+- Artifacts button moved to the top-right corner of the chat and into the chat menu.
+- "Hand over to ..." removed from the bar; switch agents directly from the message box icon.
+- A project's permissive mode now carries over when switching agents (with notice on the first switch).
+
+### Security
+
+- Fixed Antigravity chats started in permissive mode continuing to act without asking after switching to "Ask permission"; the process now reopens in the same chat with the selected mode.
+
+### Fixed
+
+- Losing permissive mode when switching agents or showing a different mode than the running process after reopening a shared chat.
+- Antigravity permissive option disappearing or failing to toggle back after switching agents.
+
 ## [2.5.0] - 2026-12-30
 
 Windows and Linux.
@@ -281,6 +322,14 @@ tested on Windows and on Ubuntu, with the known issues listed at the end.
 - After CodeDock restarts, a window still showing the old page may get a network error instead of the "reload"
   notice. Press F5.
 
+[Android 0.3.0]: https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.3.0
+[2.6.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.6.0
+[2.5.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.5.0
+[Android 0.2.0]: https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.2.0
+[2.4.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.4.0
+[2.3.1]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.3.1
+[2.3.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.3.0
+[Android 0.1.3]: https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.1.3
 [2.2.3]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.3
 [2.2.2]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.2
 [2.2.1]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.2.1
