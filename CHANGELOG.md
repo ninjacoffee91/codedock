@@ -3,6 +3,46 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [Android 0.4.0] - 2026-12-31
+
+🎆 *Released on New Year's Eve. Happy New Year, and thanks for reading! / Feliz Ano Novo!*
+
+Public preview of the Android app. Files and Artifacts need CodeDock 2.7.0 or newer on your computer.
+
+### Added
+
+- Download files from the computer (from a path in a chat or the new Files tab), with resume and checksum, to Downloads/CodeDock.
+- Install an APK right after downloading it, showing package, version and checksum first.
+- Send files to the computer's Downloads/CodeDock.
+- A chat's Artifacts, in the menu.
+- Fingerprint or screen lock before downloading, valid for 5 minutes.
+- New permission: install unknown apps, used only by the Install button.
+
+### Fixed
+
+- In the open chats list, a chat at the usage limit was narrower than the others.
+
+## [2.7.0] - 2026-12-31
+
+🎆 *Released on New Year's Eve. Happy New Year, and thanks for reading! / Feliz Ano Novo!*
+
+### Added
+
+- Files from paired computers: browse project folders, download, and send to `Downloads/CodeDock`, with resume and checksum.
+- "Download to this computer" on paths mentioned in chats and in Artifacts; Artifacts panel in chats on another computer.
+- Per-project reach ("Files from afar") and a global switch in "Access to this computer".
+- Unsent text and attachments restored after restarting CodeDock (local only, 30 days).
+- Optional phone notices through ntfy, with generic text (off by default).
+
+### Changed
+
+- Already paired devices can download project files and files mentioned in chats, and send files, unless turned off.
+- Answers appear gradually and already formatted; scrolling up is no longer undone.
+
+### Fixed
+
+- Build-machine folder paths no longer embedded in the programs.
+
 ## [Android 0.3.0] - 2026-12-30
 
 Public preview of the Android app. Agent switching, held messages and stopped tabs need CodeDock 2.6.0 or newer on your computer.
@@ -322,6 +362,8 @@ tested on Windows and on Ubuntu, with the known issues listed at the end.
 - After CodeDock restarts, a window still showing the old page may get a network error instead of the "reload"
   notice. Press F5.
 
+[Android 0.4.0]: https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.4.0
+[2.7.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.7.0
 [Android 0.3.0]: https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.3.0
 [2.6.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.6.0
 [2.5.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.5.0
