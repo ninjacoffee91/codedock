@@ -3,6 +3,35 @@
 Public changes to CodeDock. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions
 follow [Semantic Versioning](https://semver.org/).
 
+## [Android 0.5.0] - 2027-01-02
+
+Public preview of the Android app. The new features need CodeDock 2.8.0 on your computer.
+
+### Added
+
+- Dictation: the phone records and Whisper on your Windows computer transcribes.
+- Search in the chats of every project on the connected computer.
+- What each answer changed, with comments on a line.
+- Bring a project from Google Drive to the computer, with a summary and fingerprint or screen lock.
+- New permission: microphone, used only while dictating.
+
+## [2.8.0] - 2027-01-02
+
+### Added
+
+- Optional voice dictation on Windows, with Whisper running on your computer.
+- Search in all chats, including other accounts and archived ones (Ctrl+Shift+F).
+- What each answer changed: files, lines and comments on a line.
+
+### Changed
+
+- Bringing a project from Google Drive through remote access now requires a summary of the changes. Computers on 2.7.0 or older can no longer do it on a 2.8.0 computer.
+- If the project's Claude account is signed out, chats open with the first signed-in account and say so.
+
+### Fixed
+
+- Access to another computer could drop and reconnect endlessly.
+
 ## [Android 0.4.0] - 2026-12-31
 
 🎆 *Released on New Year's Eve. Happy New Year, and thanks for reading! / Feliz Ano Novo!*
@@ -362,6 +391,8 @@ tested on Windows and on Ubuntu, with the known issues listed at the end.
 - After CodeDock restarts, a window still showing the old page may get a network error instead of the "reload"
   notice. Press F5.
 
+[Android 0.5.0]: https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.5.0
+[2.8.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.8.0
 [Android 0.4.0]: https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.4.0
 [2.7.0]: https://github.com/ninjacoffee91/codedock/releases/tag/v2.7.0
 [Android 0.3.0]: https://github.com/ninjacoffee91/codedock/releases/tag/android-v0.3.0
