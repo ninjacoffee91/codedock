@@ -53,8 +53,9 @@ Os instaladores ficam na página de [Releases](https://github.com/ninjacoffee91/
 **[2.8.0](https://github.com/ninjacoffee91/codedock/releases/tag/v2.8.0)**, para Windows e Linux; o que mudou está no
 [changelog](CHANGELOG.md) (em inglês).
 
-- Você precisa do [Claude Code](https://github.com/anthropics/claude-code) instalado e funcionando. O
-  Antigravity é opcional.
+- Você precisa de pelo menos um agente de código compatível instalado e funcionando: o
+  [Claude Code](https://github.com/anthropics/claude-code) ou o Antigravity CLI, do Google. O suporte ao Codex CLI está em
+  desenvolvimento.
 - O app fala português e inglês. Ele segue o idioma do sistema; para escolher, use Preferências > Geral > Idioma.
 - O instalador do Windows ainda não tem assinatura digital, então o Windows pode mostrar "O Windows protegeu o computador".
   Clique em "Mais informações" e depois em "Executar assim mesmo".
